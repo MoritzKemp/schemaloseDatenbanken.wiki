@@ -1,6 +1,7 @@
 ## Zeitplan
 
 Arbeitswochen:
+
 1. 24.10 - 28.10 
 2. 31.10 - 04.11
 3. 07.11 - 11.11
@@ -20,3 +21,4 @@ Arbeitswochen:
 2. 02.12 - Zwischenbericht
 3. 02.12 - MapReduce-Kapitel 6C
 4. 16.12 - Hadoop-Kapitel 6D1
+5. 06.01 - Ausarbeitung Projektarbeit
