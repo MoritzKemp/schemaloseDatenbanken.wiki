@@ -17,9 +17,13 @@ Arbeitswochen:
 
 ## Meilensteine
 
-1. 28.11 - Expose
-2. 25.11 - HBase im Standalone-Modus
-3. 02.12 - Zwischenbericht && MapReduce-Kapitel 6C
-4. 16.12 - Hadoop-Kapitel 6D1 && HBase-Kapitel 6D2 && Client-Anwendung fertig stellen
-5. 23.12 - Cluster-Installation fertig
-6. 06.01 - Ausarbeitung Projektarbeit
+1. 28.10 - Expose
+2. 25.11 - HBase im Standalone-Modus auf einer Windows-Maschine installieren und CRUD-Operationen mit Testdaten durchführen.
+3. 25.11 - One-Million-Dataset importieren
+4. 02.12 - Zwischenbericht
+5. 02.12 - MapReduce-Kapitel 6C
+6. 02.12 - Hadoop-Kapitel 6D1  
+7. 16.12 - HBase-Kapitel 6D2 
+8. 16.12 - Client-Anwendung fertig stellen
+9. 23.12 - Cluster-Installation abgeschlossen
+10. 06.01 - Ausarbeitung Projektarbeit
